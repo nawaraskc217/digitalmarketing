@@ -2,10 +2,10 @@ User-agent: *
 Allow: /
 
 # Sitemap location
-Sitemap: https://sowravhasan.github.io/sitemap.xml
+Sitemap: https://Nawarashasan.github.io/sitemap.xml
 
 # RSS Feed location  
-Sitemap: https://sowravhasan.github.io/rss.xml
+Sitemap: https://Nawarashasan.github.io/rss.xml
 
 # Allow crawling of important pages and directories
 Allow: /index.html

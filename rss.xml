@@ -3,32 +3,32 @@
     xmlns:atom="http://www.w3.org/2005/Atom"
     xmlns:content="http://purl.org/rss/1.0/modules/content/">
     <channel>
-        <title>Sowrav Hasan - WordPress Expert Portfolio</title>
-        <link>https://sowravhasan.github.io/</link>
+        <title>Nawaras K.C - WordPress Expert Portfolio</title>
+        <link>https://Nawarashasan.github.io/</link>
         <description>Professional WordPress Developer and Website Designer Freelancer specializing in custom WordPress themes, WooCommerce development, responsive web design, and SEO optimization.</description>
         <language>en-US</language>
         <lastBuildDate>Fri, 06 Sep 2025 00:00:00 +0000</lastBuildDate>
         <pubDate>Fri, 06 Sep 2025 00:00:00 +0000</pubDate>
         <ttl>1440</ttl>
-        <managingEditor>sowravhasan101@gmail.com (Sowrav Hasan)</managingEditor>
-        <webMaster>sowravhasan101@gmail.com (Sowrav Hasan)</webMaster>
-        <copyright>© 2025 Sowrav Hasan. All rights reserved.</copyright>
+        <managingEditor>nawaraskc888@zohomil.com (Nawaras K.C)</managingEditor>
+        <webMaster>nawaraskc888@zohomil.com (Nawaras K.C)</webMaster>
+        <copyright>© 2025 Nawaras K.C. All rights reserved.</copyright>
         <category>Web Development</category>
         <category>WordPress</category>
         <category>Freelancing</category>
         <image>
             <url>https://i.ibb.co/Y7PsKqZ/IMG-2041.jpg</url>
-            <title>Sowrav Hasan - WordPress Expert</title>
-            <link>https://sowravhasan.github.io/</link>
+            <title>Nawaras K.C - WordPress Expert</title>
+            <link>https://Nawarashasan.github.io/</link>
             <width>144</width>
             <height>144</height>
         </image>
-        <atom:link href="https://sowravhasan.github.io/rss.xml" rel="self" type="application/rss+xml" />
+        <atom:link href="https://Nawarashasan.github.io/rss.xml" rel="self" type="application/rss+xml" />
 
         <!-- Portfolio Updates -->
         <item>
             <title>Portfolio Website Launch - Modern WordPress Expert Portfolio</title>
-            <link>https://sowravhasan.github.io/</link>
+            <link>https://Nawarashasan.github.io/</link>
             <description>Launching my new professional portfolio website showcasing WordPress development expertise, custom themes, WooCommerce stores, and modern web solutions.</description>
             <content:encoded><![CDATA[
         <p>I'm excited to launch my new professional portfolio website! This modern, SEO-optimized site showcases my expertise in:</p>
@@ -48,20 +48,20 @@
           <li>Easy contact options including WhatsApp integration</li>
           <li>Mobile-responsive design for all devices</li>
         </ul>
-        <p>Ready to transform your business with professional WordPress solutions? <a href="https://sowravhasan.github.io/#contact">Get in touch today!</a></p>
+        <p>Ready to transform your business with professional WordPress solutions? <a href="https://Nawarashasan.github.io/#contact">Get in touch today!</a></p>
       ]]>            </content:encoded>
             <category>Portfolio</category>
             <category>WordPress</category>
             <category>Web Development</category>
             <pubDate>Fri, 06 Sep 2025 00:00:00 +0000</pubDate>
-            <guid isPermaLink="false">sowravhasan-portfolio-launch-2025</guid>
-            <author>sowravhasan101@gmail.com (Sowrav Hasan)</author>
+            <guid isPermaLink="false">Nawarashasan-portfolio-launch-2025</guid>
+            <author>nawaraskc888@zohomil.com (Nawaras K.C)</author>
         </item>
 
         <!-- Services Update -->
         <item>
             <title>New Service Packages - WordPress Development Solutions</title>
-            <link>https://sowravhasan.github.io/#pricing</link>
+            <link>https://Nawarashasan.github.io/#pricing</link>
             <description>Introducing comprehensive WordPress development service packages designed to meet diverse business needs - from startups to enterprise-level projects.</description>
             <content:encoded><![CDATA[
         <p>I'm pleased to announce new structured service packages for WordPress development projects:</p>
@@ -101,20 +101,20 @@
           <li>6 Months Support</li>
         </ul>
 
-        <p>Each package includes comprehensive testing, documentation, and ongoing support. <a href="https://wa.me/8801882408643">Contact me on WhatsApp</a> to discuss your project requirements!</p>
+        <p>Each package includes comprehensive testing, documentation, and ongoing support. <a href="https://wa.me/9779841955955">Contact me on WhatsApp</a> to discuss your project requirements!</p>
       ]]>            </content:encoded>
             <category>Services</category>
             <category>WordPress</category>
             <category>Pricing</category>
             <pubDate>Thu, 05 Sep 2025 00:00:00 +0000</pubDate>
             <guid isPermaLink="false">wordpress-service-packages-2025</guid>
-            <author>sowravhasan101@gmail.com (Sowrav Hasan)</author>
+            <author>nawaraskc888@zohomil.com (Nawaras K.C)</author>
         </item>
 
         <!-- WordPress Expertise -->
         <item>
             <title>WordPress Development Expertise - Custom Themes and Solutions</title>
-            <link>https://sowravhasan.github.io/#services</link>
+            <link>https://Nawarashasan.github.io/#services</link>
             <description>Showcasing expertise in WordPress development, custom theme creation, WooCommerce integration, and modern web development practices.</description>
             <content:encoded><![CDATA[
         <p>With over 3 years of WordPress development experience and 150+ completed projects, I specialize in creating high-performance websites that drive business growth.</p>
@@ -146,14 +146,14 @@
           <li>Mobile-first responsive design</li>
         </ul>
 
-        <p>Ready to elevate your online presence? <a href="https://sowravhasan.github.io/#contact">Let's discuss your project</a> and create something amazing together!</p>
+        <p>Ready to elevate your online presence? <a href="https://Nawarashasan.github.io/#contact">Let's discuss your project</a> and create something amazing together!</p>
       ]]>            </content:encoded>
             <category>WordPress</category>
             <category>Development</category>
             <category>Expertise</category>
             <pubDate>Wed, 04 Sep 2025 00:00:00 +0000</pubDate>
             <guid isPermaLink="false">wordpress-development-expertise-2025</guid>
-            <author>sowravhasan101@gmail.com (Sowrav Hasan)</author>
+            <author>nawaraskc888@zohomil.com (Nawaras K.C)</author>
         </item>
 
     </channel>

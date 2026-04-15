@@ -1,14 +1,14 @@
-# Sowrav Hasan - WordPress Expert Portfolio
+# Nawaras K.C - WordPress Expert Portfolio
 
 /* TEAM */
-Developer: Sowrav Hasan
-Site: https://sowravhasan.github.io/
-Email: sowravhasan101@gmail.com
-WhatsApp: +8801882408643
-Location: Dhaka, Bangladesh
-Social: linkedin.com/in/sowrav-hasan/
-Social: github.com/sowravhasan
-Social: facebook.com/sowravhasan0
+Developer: Nawaras K.C
+Site: https://Nawarashasan.github.io/
+Email: nawaraskc888@zohomil.com
+WhatsApp: +9779841955955
+Location: Nepal
+Social: linkedin.com/in/Nawaras-hasan/
+Social: github.com/Nawarashasan
+Social: facebook.com/Nawarashasan0
 
 /* THANKS */
 Bootstrap Team - https://getbootstrap.com/
@@ -24,7 +24,7 @@ Standards: HTML5, CSS3, JavaScript ES6+
 Components: Bootstrap 5.3.3, Font Awesome 6.6.0
 Software: VS Code, GitHub, Adobe XD
 Hosting: GitHub Pages
-Domain: sowravhasan.github.io
+Domain: Nawarashasan.github.io
 
 /* SPECIALTIES */
 WordPress Development
@@ -52,10 +52,10 @@ Technical Consultation
 
 /* CONTACT */
 Ready for a new project?
-Email: sowravhasan101@gmail.com
-WhatsApp: https://wa.me/8801882408643
-LinkedIn: https://www.linkedin.com/in/sowrav-hasan/
-Portfolio: https://sowravhasan.github.io/
+Email: nawaraskc888@zohomil.com
+WhatsApp: https://wa.me/9779841955955
+LinkedIn: https://www.linkedin.com/in/Nawaras-hasan/
+Portfolio: https://Nawarashasan.github.io/
 
 /* STATS */
 Experience: 3+ Years

@@ -1,13 +1,13 @@
-# 🚀 Sowrav Hasan - WordPress Expert Portfolio
+# 🚀 Nawaras K.C - WordPress Expert Portfolio
 
-[![Website Status](https://img.shields.io/website?url=https%3A%2F%2Fsowravhasan.github.io)](https://sowravhasan.github.io/)
+[![Website Status](https://img.shields.io/website?url=https%3A%2F%2FNawarashasan.github.io)](https://Nawarashasan.github.io/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Live-brightgreen)](https://sowravhasan.github.io/)
+[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Live-brightgreen)](https://Nawarashasan.github.io/)
 
-![Sowrav Hasan Portfolio Banner](https://i.ibb.co/Y7PsKqZ/IMG-2041.jpg)
+![Nawaras K.C Portfolio Banner](https://i.ibb.co/Y7PsKqZ/IMG-2041.jpg)
 
 ## 🌟 Live Demo
-**🔗 Live Site:** [https://sowravhasan.github.io/](https://sowravhasan.github.io/)
+**🔗 Live Site:** [https://Nawarashasan.github.io/](https://Nawarashasan.github.io/)
 
 ## 👨‍💻 About Me
 Professional WordPress developer and website designer freelancer specializing in:
@@ -83,14 +83,14 @@ Professional WordPress developer and website designer freelancer specializing in
 ## 📱 Contact & Social Media
 
 ### 🔗 Get In Touch
-- 📧 **Email:** [sowravhasan101@gmail.com](mailto:sowravhasan101@gmail.com)
-- 💬 **WhatsApp:** [+8801882408643](https://wa.me/8801882408643)
-- 💼 **LinkedIn:** [Sowrav Hasan](https://www.linkedin.com/in/sowrav-hasan/)
-- 🐙 **GitHub:** [@sowravhasan](https://github.com/sowravhasan)
+- 📧 **Email:** [nawaraskc888@zohomil.com](mailto:nawaraskc888@zohomil.com)
+- 💬 **WhatsApp:** [+9779841955955](https://wa.me/9779841955955)
+- 💼 **LinkedIn:** [Nawaras K.C](https://www.linkedin.com/in/Nawaras-hasan/)
+- 🐙 **GitHub:** [@Nawarashasan](https://github.com/Nawarashasan)
 
 ### 🌟 Freelance Platforms
 - 🟢 **Upwork:** [Top Rated Freelancer](https://www.upwork.com/freelancers/~016f66d129914c34af)
-- 🟢 **Fiverr:** [Level 2 Seller](https://www.fiverr.com/sowrav_hasan/)
+- 🟢 **Fiverr:** [Level 2 Seller](https://www.fiverr.com/Nawaras_hasan/)
 
 ## 🚀 Deployment to GitHub Pages
 
@@ -107,7 +107,7 @@ This is a **static website** that can be easily deployed to GitHub Pages:
 ## 📁 Project Structure
 
 ```
-sowrav-portfolio/
+Nawaras-portfolio/
 ├── 📁 css/                   # Stylesheets
 ├── 📁 js/                    # JavaScript files
 ├── 📁 images/                # Optimized images
@@ -146,8 +146,8 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 
 ## 📈 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sowravhasan&show_icons=true&theme=radical)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sowravhasan&layout=compact&theme=radical)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Nawarashasan&show_icons=true&theme=radical)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Nawarashasan&layout=compact&theme=radical)
 
 ## 💝 Support My Work
 
@@ -161,7 +161,7 @@ If you find this portfolio helpful or inspiring, please consider:
 
 **⚡ Ready to transform your business with a stunning WordPress website?**
 
-📞 **Let's connect:** [sowravhasan101@gmail.com](mailto:sowravhasan101@gmail.com) | [WhatsApp](https://wa.me/8801882408643)
+📞 **Let's connect:** [nawaraskc888@zohomil.com](mailto:nawaraskc888@zohomil.com) | [WhatsApp](https://wa.me/9779841955955)
 
 ---
-**© 2025 Sowrav Hasan. All rights reserved. Built with ❤️ and WordPress expertise.**
+**© 2025 Nawaras K.C. All rights reserved. Built with ❤️ and WordPress expertise.**
